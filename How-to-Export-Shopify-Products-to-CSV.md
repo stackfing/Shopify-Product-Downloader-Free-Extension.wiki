@@ -10,3 +10,5 @@ If you are looking for a way to **download Shopify product images** or **export 
 ### Why do you need this?
 * **For Dropshipping:** Fast product sourcing.
 * **For Competitor Research:** Analyze pricing and descriptions.
+
+[👉 Get the Extension on Chrome Web Store](https://chromewebstore.google.com/detail/shopify-product-downloade/fappdhgcmmejmmeigmgbnddnjefdkonh)
