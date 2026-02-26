@@ -8,4 +8,4 @@ Welcome to the official documentation for the **Shopify Product Downloader**. Th
 * [[Frequently Asked Questions]] - Troubleshoot common issues.
 * [[Comparison: Shopify Downloader vs Others]] - Why choose us?
 
-[👉 Get the Extension on Chrome Web Store](你的链接)
+[👉 Get the Extension on Chrome Web Store](https://chromewebstore.google.com/detail/shopify-product-downloade/fappdhgcmmejmmeigmgbnddnjefdkonh)
