@@ -11,3 +11,5 @@ A: Yes, our tool captures high-resolution product images and includes their URLs
 
 ### Q: Does it work on any website?
 A: It works on any website built with Shopify. Just click the icon to detect.
+
+[👉 Get the Extension on Chrome Web Store](https://chromewebstore.google.com/detail/shopify-product-downloade/fappdhgcmmejmmeigmgbnddnjefdkonh)
